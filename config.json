@@ -1,0 +1,14 @@
+{
+    "log_file": "system.log",
+    "patterns": [
+        "ERROR",
+        "WARNING",
+        "failed",
+        "critical"
+    ],
+    "email": {
+        "sender": "yourgmail@gmail.com",
+        "password": "your-app-password",
+        "receiver": "yourgmail@gmail.com"
+    }
+}
